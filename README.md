@@ -50,7 +50,7 @@ Whether you want a quick cleanup or a multi-pass, unrecoverable destruction, Sav
 git clone https://github.com/YOUR_USERNAME/savemyass.git
 cd savemyass
 ```
-گگگ
+
 Make the script executable:
 ```bash
 chmod +x SaveMyAss.sh
